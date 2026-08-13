@@ -13,7 +13,7 @@ My work bridges **biology, bioinformatics, data analysis, and high-performance c
 
 - **Large-Scale Genomics**
   - Genome annotation and comparative genomics
-  - Analysis across hundreds of plant and animal genomes
+  - Large-scale TE annotation across ~590 vertebrate genomes and selected plant genomes
   - Reproducible computational workflows
 
 - **HPC & Workflow Optimization**
